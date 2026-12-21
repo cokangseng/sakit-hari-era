@@ -608,7 +608,7 @@
                                 "bestRating": "5"
                             },
                             "datePublished": "2026-09-19",
-                            "reviewBody": “Kisah perjuangan pemuda ini benar-benar menyentuh. Saya belajar bahwa keterbatasan bukan alasan untuk berhenti memperjuangkan masa depan.”",
+                            "reviewBody": “Kisah perjuangan pemuda ini benar-benar menyentuh. Saya belajar bahwa keterbatasan bukan alasan untuk berhenti memperjuangkan masa depan.”,
                             "author": {
                                 "@type": "Person",
                                 "name": "Sukardi"
@@ -706,7 +706,7 @@
                                 "acceptedAnswer": {
                                     "@type": "Answer",
                                     "text": "Asta merupakan tokoh fiktif yang berasal dari keluarga sederhana. Perjalanan hidupnya menggambarkan semangat generasi muda dalam menghadapi tantangan dan memperjuangkan impian meskipun berada dalam kondisi yang sulit."
-                                }
+                                }   
                                 },
                                 {
                                 "@type": "Question",
