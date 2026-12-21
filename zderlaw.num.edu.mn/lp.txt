@@ -608,7 +608,7 @@
                                 "bestRating": "5"
                             },
                             "datePublished": "2026-09-19",
-                            "reviewBody": “Kisah perjuangan pemuda ini benar-benar menyentuh. Saya belajar bahwa keterbatasan bukan alasan untuk berhenti memperjuangkan masa depan.”,
+                            "reviewBody": “
                             "author": {
                                 "@type": "Person",
                                 "name": "Sukardi"
@@ -713,7 +713,7 @@
                                 "name": "Apa yang mendorong seorang pemuda untuk berani mengubah jalan hidupnya?",
                                 "acceptedAnswer": {
                                     "@type": "Answer",
-                                    "text": "Keinginan memperbaiki keadaan keluarga, mewujudkan impian, dan membangun masa depan yang lebih baik menjadi motivasi utama untuk bangkit serta menghadapi berbagai tantangan kehidupan."
+                                    "text": "Keinginan memperbaiki keadaan keluarga, mewujudkan impian, dan membangun masa depan yang lebih baik menjadi     motivasi utama untuk bangkit serta menghadapi berbagai tantangan kehidupan."
                                 }
                                 },
                                 {
