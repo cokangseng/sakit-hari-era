@@ -2290,7 +2290,7 @@ font-size:12px;
   "@context": "https://schema.org",
   "@type": "Product",
   "@id": "https://verdantecospa.com/#product",
-  "name": "LANDAKTOTO | Situs Toto Slot Online Game & Bandar Toto Togel Resmi Depo 5K",
+  "name": "SLOT88 | Platform Landaktoto & Informasi Slot Gacor Slot777 Hari Ini",
   "image": [
     "https://landaktotopro.org/images/logo-LANDAKTOTO.gif"
   ],
